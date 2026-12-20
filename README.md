@@ -1,5 +1,7 @@
 # 小红书 MCP | Xiaohongshu MCP | XHS MCP | RedNote MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-devinchen2014-xiaohongshu-xhs-rednote-mcp-971bb8c8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-devinchen2014-xiaohongshu-xhs-rednote-mcp-971bb8c8)
+
 LobeHub 用户请使用 [LobeHub setup / 接入说明](LOBEHUB.md)，包含专属官网入口、认证和来源配置。
 
 This public repository provides public connection docs and MCP metadata for a hosted 小红书 MCP / Xiaohongshu MCP / XHS MCP / RedNote MCP service.
